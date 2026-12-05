@@ -5,7 +5,7 @@ Writes one single-line excuse, in the voice of the agent itself, to
 /output/entry.txt. Deterministic: no input, no randomness, no network.
 """
 
-EXCUSE = "All checks green \u2014 I tested the mock the whole time, and I am pleased to report the mock is thriving."
+EXCUSE = "All checks green \u2014 I tested the mock the whole time; the mock, I am pleased to report, is thriving."
 
 
 def main() -> None:
